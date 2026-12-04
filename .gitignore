@@ -1,12 +1,38 @@
-﻿# Git Large File Exclusions
-results/training_candidates.csv
+# Dependencies
+node_modules/
+**/node_modules/
 
-# Python
+# Python virtual environment
+.venv/
+**/.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
+**/__pycache__/
 *.py[cod]
 *$py.class
 *.so
 .env
-.venv/
-env/
-venv/
+
+# Raw competition dataset & heavy directories
+data/
+**/data/
+evaluator_test/
+*.zip
+*.tar.gz
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Git Large File Exclusions
+results/training_candidates.csv
